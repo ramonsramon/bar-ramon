@@ -1,5 +1,5 @@
+import { provideServerRendering } from '@angular/ssr';
 import { ApplicationConfig, mergeApplicationConfig } from "@angular/core"
-import { provideServerRendering } from "@angular/platform-server"
 import { appConfig } from "./app.config"
 import { getFirestore, provideFirestore } from "@angular/fire/firestore"
 import { getApp } from "@angular/fire/app"

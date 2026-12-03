@@ -1,4 +1,4 @@
-import { Component, Inject, OnDestroy, OnInit } from "@angular/core"
+import { Component, Inject, OnDestroy, OnInit, DOCUMENT } from "@angular/core"
 import {
     DomSanitizer,
     Meta,
@@ -11,7 +11,7 @@ import { switchMap } from "rxjs/operators"
 import { Subscription, of } from "rxjs"
 import { Cocktail, EMPTY_COCKTAIL } from "../models/cocktail"
 import { Recipe } from "../models/recipe"
-import { DOCUMENT } from "@angular/common"
+
 import { BubbleComponent } from "../bubble/bubble.component"
 import { MoreInfoComponent } from "../more-info/more-info.component"
 import { environment } from "src/environments/environment"

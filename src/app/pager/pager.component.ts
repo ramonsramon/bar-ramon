@@ -1,15 +1,16 @@
 import {
-    Component,
-    EventEmitter,
-    Inject,
-    OnDestroy,
-    OnInit,
-    Output,
-    Signal,
-    computed,
+  Component,
+  EventEmitter,
+  Inject,
+  OnDestroy,
+  OnInit,
+  Output,
+  Signal,
+  computed,
+  DOCUMENT
 } from "@angular/core"
 import { MatIconModule } from "@angular/material/icon"
-import { DOCUMENT, NgClass } from "@angular/common"
+import { NgClass } from "@angular/common"
 import { MatButtonModule } from "@angular/material/button"
 import { BarRamonService } from "../bar-ramon.service"
 import { ActivatedRoute } from "@angular/router"
