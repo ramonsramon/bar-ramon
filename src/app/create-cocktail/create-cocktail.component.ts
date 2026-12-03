@@ -20,7 +20,6 @@ import { BarRamonService } from "../bar-ramon.service"
 
 @Component({
     selector: "app-create-cocktail",
-    standalone: true,
     imports: [
         ReactiveFormsModule,
         MatButtonModule,
@@ -30,7 +29,7 @@ import { BarRamonService } from "../bar-ramon.service"
         MatIconModule,
     ],
     templateUrl: "./create-cocktail.component.html",
-    styleUrl: "./create-cocktail.component.css",
+    styleUrl: "./create-cocktail.component.css"
 })
 export class CreateCocktailComponent {
     createCocktailForm: FormGroup<CocktailFormGroup>

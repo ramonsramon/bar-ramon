@@ -7,10 +7,9 @@ import { environment } from "src/environments/environment"
 
 @Component({
     selector: "cocktail-card",
-    standalone: true,
     imports: [BubbleComponent, RouterLink, NgOptimizedImage],
     templateUrl: "./cocktail-card.component.html",
-    styleUrls: ["./cocktail-card.component.css"],
+    styleUrls: ["./cocktail-card.component.css"]
 })
 export class CocktailCardComponent implements OnInit {
     @Input({ required: true }) cocktail: Cocktail = EMPTY_COCKTAIL

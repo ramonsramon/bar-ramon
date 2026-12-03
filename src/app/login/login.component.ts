@@ -19,7 +19,6 @@ type SignInForm = {
 
 @Component({
     selector: "app-login",
-    standalone: true,
     imports: [
         ReactiveFormsModule,
         MatButtonModule,
@@ -27,7 +26,7 @@ type SignInForm = {
         MatInputModule,
     ],
     templateUrl: "./login.component.html",
-    styleUrl: "./login.component.css",
+    styleUrl: "./login.component.css"
 })
 export class LoginComponent {
     signInForm: FormGroup<SignInForm>

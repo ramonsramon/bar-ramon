@@ -16,10 +16,9 @@ import { User } from "firebase/auth"
 
 @Component({
     selector: "navbar",
-    standalone: true,
     imports: [MatIconModule, RouterLink, NgClass, AsyncPipe],
     templateUrl: "./navbar.component.html",
-    styleUrls: ["./navbar.component.css"],
+    styleUrls: ["./navbar.component.css"]
 })
 export class NavbarComponent implements OnInit, OnDestroy {
     @Input() navLinks: NavLink[] = []

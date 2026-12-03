@@ -18,10 +18,9 @@ import { environment } from "src/environments/environment"
 
 @Component({
     selector: "cocktail-page",
-    standalone: true,
     imports: [BubbleComponent, MoreInfoComponent],
     templateUrl: "./cocktail-page.component.html",
-    styleUrls: ["./cocktail-page.component.css"],
+    styleUrls: ["./cocktail-page.component.css"]
 })
 export class CocktailPageComponent implements OnInit, OnDestroy {
     private script: HTMLScriptElement

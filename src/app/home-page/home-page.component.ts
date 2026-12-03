@@ -18,7 +18,6 @@ type BarRamonParams = {
 
 @Component({
     selector: "home-page",
-    standalone: true,
     imports: [
         CocktailListComponent,
         PagerComponent,
@@ -26,7 +25,7 @@ type BarRamonParams = {
         MatIconModule,
     ],
     templateUrl: "./home-page.component.html",
-    styleUrls: ["./home-page.component.css"],
+    styleUrls: ["./home-page.component.css"]
 })
 export class HomePageComponent implements OnInit, OnDestroy {
     readonly basePage: number = 1

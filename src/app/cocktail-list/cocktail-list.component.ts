@@ -4,10 +4,9 @@ import { CocktailCardComponent } from "../cocktail-card/cocktail-card.component"
 
 @Component({
     selector: "cocktail-list",
-    standalone: true,
     imports: [CocktailCardComponent],
     templateUrl: "./cocktail-list.component.html",
-    styleUrls: ["./cocktail-list.component.css"],
+    styleUrls: ["./cocktail-list.component.css"]
 })
 export class CocktailListComponent {
     @Input({ required: true }) cocktails: Cocktail[] | null = []

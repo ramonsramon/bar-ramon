@@ -6,10 +6,9 @@ import { MatButtonModule } from "@angular/material/button"
 
 @Component({
     selector: "more-info",
-    standalone: true,
     imports: [RatingComponent, NgClass, RecipeTimePipe, MatButtonModule],
     templateUrl: "./more-info.component.html",
-    styleUrls: ["./more-info.component.css"],
+    styleUrls: ["./more-info.component.css"]
 })
 export class MoreInfoComponent {
     @Input() rating = 0

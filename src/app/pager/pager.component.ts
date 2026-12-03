@@ -17,10 +17,9 @@ import { Subscription } from "rxjs"
 
 @Component({
     selector: "pager",
-    standalone: true,
     imports: [MatIconModule, NgClass, MatButtonModule],
     templateUrl: "./pager.component.html",
-    styleUrls: ["./pager.component.css"],
+    styleUrls: ["./pager.component.css"]
 })
 export class PagerComponent implements OnInit, OnDestroy {
     currentPage = 1
