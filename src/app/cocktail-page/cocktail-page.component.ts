@@ -14,7 +14,7 @@ import { Recipe } from "../models/recipe"
 
 import { BubbleComponent } from "../bubble/bubble.component"
 import { MoreInfoComponent } from "../more-info/more-info.component"
-import { environment } from "src/environments/environment"
+import { environment } from "../../environments/environment"
 
 @Component({
     selector: "cocktail-page",

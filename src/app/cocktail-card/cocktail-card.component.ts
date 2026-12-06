@@ -3,7 +3,7 @@ import { Cocktail, EMPTY_COCKTAIL } from "../models/cocktail"
 import { BubbleComponent } from "../bubble/bubble.component"
 import { RouterLink } from "@angular/router"
 import { NgOptimizedImage } from "@angular/common"
-import { environment } from "src/environments/environment"
+import { environment } from "../../environments/environment"
 
 @Component({
     selector: "cocktail-card",
