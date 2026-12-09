@@ -1,4 +1,4 @@
-import { Component, Inject, OnDestroy, OnInit } from "@angular/core"
+import { Component, Inject, OnDestroy, OnInit, DOCUMENT, ChangeDetectionStrategy } from "@angular/core"
 import {
     DomSanitizer,
     Meta,
@@ -11,17 +11,17 @@ import { switchMap } from "rxjs/operators"
 import { Subscription, of } from "rxjs"
 import { Cocktail, EMPTY_COCKTAIL } from "../models/cocktail"
 import { Recipe } from "../models/recipe"
-import { DOCUMENT } from "@angular/common"
+
 import { BubbleComponent } from "../bubble/bubble.component"
 import { MoreInfoComponent } from "../more-info/more-info.component"
-import { environment } from "src/environments/environment"
+import { environment } from "../../environments/environment"
 
 @Component({
     selector: "cocktail-page",
-    standalone: true,
     imports: [BubbleComponent, MoreInfoComponent],
     templateUrl: "./cocktail-page.component.html",
-    styleUrls: ["./cocktail-page.component.css"],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrls: ["./cocktail-page.component.css"]
 })
 export class CocktailPageComponent implements OnInit, OnDestroy {
     private script: HTMLScriptElement

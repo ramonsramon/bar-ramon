@@ -1,9 +1,10 @@
 import {
-    Component,
-    Input,
-    OnDestroy,
-    OnInit,
-    afterNextRender,
+  Component,
+  Input,
+  OnDestroy,
+  OnInit,
+  afterNextRender,
+  ChangeDetectionStrategy
 } from "@angular/core"
 import { NavLink } from "../models/nav-link"
 import { NavigationEnd, Router, RouterLink } from "@angular/router"
@@ -16,10 +17,10 @@ import { User } from "firebase/auth"
 
 @Component({
     selector: "navbar",
-    standalone: true,
     imports: [MatIconModule, RouterLink, NgClass, AsyncPipe],
     templateUrl: "./navbar.component.html",
-    styleUrls: ["./navbar.component.css"],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrls: ["./navbar.component.css"]
 })
 export class NavbarComponent implements OnInit, OnDestroy {
     @Input() navLinks: NavLink[] = []

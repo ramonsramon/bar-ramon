@@ -17,7 +17,7 @@ import { Observable } from "rxjs"
 import { Cocktail } from "./models/cocktail"
 import { HttpClient, HttpResponse } from "@angular/common/http"
 import { Contact } from "./models/contact"
-import { environment } from "src/environments/environment"
+import { environment } from "../environments/environment"
 import {
     Auth,
     User,

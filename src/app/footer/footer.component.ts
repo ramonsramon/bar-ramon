@@ -1,4 +1,4 @@
-import { Component } from "@angular/core"
+import { Component, ChangeDetectionStrategy } from "@angular/core"
 import {
     FormControl,
     FormGroup,
@@ -15,7 +15,6 @@ import { HttpResponse } from "@angular/common/http"
 
 @Component({
     selector: "footer",
-    standalone: true,
     imports: [
         MatIconModule,
         ReactiveFormsModule,
@@ -23,7 +22,8 @@ import { HttpResponse } from "@angular/common/http"
         MatProgressSpinnerModule,
     ],
     templateUrl: "./footer.component.html",
-    styleUrl: "./footer.component.css",
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: "./footer.component.css"
 })
 export class FooterComponent {
     newSubForm: FormGroup<ContactForm>

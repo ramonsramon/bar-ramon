@@ -1,4 +1,4 @@
-import { Component } from "@angular/core"
+import { Component, ChangeDetectionStrategy } from "@angular/core"
 import {
     FormControl,
     FormGroup,
@@ -19,7 +19,6 @@ type SignInForm = {
 
 @Component({
     selector: "app-login",
-    standalone: true,
     imports: [
         ReactiveFormsModule,
         MatButtonModule,
@@ -27,7 +26,8 @@ type SignInForm = {
         MatInputModule,
     ],
     templateUrl: "./login.component.html",
-    styleUrl: "./login.component.css",
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrl: "./login.component.css"
 })
 export class LoginComponent {
     signInForm: FormGroup<SignInForm>

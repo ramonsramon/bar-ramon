@@ -1,15 +1,17 @@
 import {
-    Component,
-    EventEmitter,
-    Inject,
-    OnDestroy,
-    OnInit,
-    Output,
-    Signal,
-    computed,
+  Component,
+  EventEmitter,
+  Inject,
+  OnDestroy,
+  OnInit,
+  Output,
+  Signal,
+  computed,
+  DOCUMENT,
+  ChangeDetectionStrategy
 } from "@angular/core"
 import { MatIconModule } from "@angular/material/icon"
-import { DOCUMENT, NgClass } from "@angular/common"
+import { NgClass } from "@angular/common"
 import { MatButtonModule } from "@angular/material/button"
 import { BarRamonService } from "../bar-ramon.service"
 import { ActivatedRoute } from "@angular/router"
@@ -17,10 +19,10 @@ import { Subscription } from "rxjs"
 
 @Component({
     selector: "pager",
-    standalone: true,
     imports: [MatIconModule, NgClass, MatButtonModule],
     templateUrl: "./pager.component.html",
-    styleUrls: ["./pager.component.css"],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    styleUrls: ["./pager.component.css"]
 })
 export class PagerComponent implements OnInit, OnDestroy {
     currentPage = 1
