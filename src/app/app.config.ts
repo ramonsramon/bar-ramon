@@ -1,4 +1,4 @@
-import { provideHttpClient, withFetch } from "@angular/common/http"
+import { provideHttpClient } from "@angular/common/http"
 import { isPlatformBrowser } from "@angular/common"
 import { BarRamonService } from "./bar-ramon.service"
 import {
@@ -13,8 +13,9 @@ import {
     getFirestore,
     initializeFirestore,
     provideFirestore,
+    persistentLocalCache,
+    persistentMultipleTabManager
 } from "@angular/fire/firestore"
-import { persistentLocalCache } from "firebase/firestore"
 import { provideAnalytics } from "@angular/fire/analytics"
 import { getAnalytics } from "firebase/analytics"
 import { provideAuth } from "@angular/fire/auth"
@@ -33,7 +34,7 @@ import { provideClientHydration, withNoIncrementalHydration } from "@angular/pla
 export const appConfig: ApplicationConfig = {
     providers: [
         BarRamonService,
-        provideHttpClient(withFetch()),
+        provideHttpClient(),
         provideClientHydration(withNoIncrementalHydration()),
         provideFirebaseApp(() =>
             getApps().length ? getApp() : initializeApp(environment.firebase)
@@ -45,7 +46,11 @@ export const appConfig: ApplicationConfig = {
             if (isPlatformBrowser(platformId)) {
                 return initializeFirestore(
                     app,
-                    { localCache: persistentLocalCache({}) },
+                    {
+                        localCache: persistentLocalCache({
+                            tabManager: persistentMultipleTabManager()
+                        })
+                    },
                     environment.databaseId
                 )
             }
