@@ -19,7 +19,6 @@ import { provideAnalytics } from "@angular/fire/analytics"
 import { getAnalytics } from "firebase/analytics"
 import { provideAuth } from "@angular/fire/auth"
 import { getAuth } from "firebase/auth"
-import { provideAnimations } from "@angular/platform-browser/animations"
 import {
     ApplicationConfig,
     PLATFORM_ID,
@@ -55,7 +54,6 @@ export const appConfig: ApplicationConfig = {
         }),
         provideAnalytics(() => getAnalytics()),
         provideAuth(() => getAuth()),
-        provideAnimations(),
         importProvidersFrom(
             ServiceWorkerModule.register("ngsw-worker.js", {
                 enabled: !isDevMode(),
