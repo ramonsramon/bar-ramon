@@ -1,10 +1,11 @@
-import { Component, Input, OnInit } from "@angular/core"
+import { Component, Input, OnInit, ChangeDetectionStrategy } from "@angular/core"
 import { MatIconModule } from "@angular/material/icon"
 
 @Component({
     selector: "rating",
     imports: [MatIconModule],
     templateUrl: "./rating.component.html",
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ["./rating.component.css"]
 })
 export class RatingComponent implements OnInit {

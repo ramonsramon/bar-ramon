@@ -29,13 +29,13 @@ import {
 import { ServiceWorkerModule } from "@angular/service-worker"
 import { provideRouter } from "@angular/router"
 import { routes } from "./app.routes"
-import { provideClientHydration } from "@angular/platform-browser"
+import { provideClientHydration, withNoIncrementalHydration } from "@angular/platform-browser"
 
 export const appConfig: ApplicationConfig = {
     providers: [
         BarRamonService,
         provideHttpClient(withFetch()),
-        provideClientHydration(),
+        provideClientHydration(withNoIncrementalHydration()),
         provideFirebaseApp(() =>
             getApps().length ? getApp() : initializeApp(environment.firebase)
         ),

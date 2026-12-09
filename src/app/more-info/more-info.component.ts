@@ -1,4 +1,4 @@
-import { Component, Input } from "@angular/core"
+import { Component, Input, ChangeDetectionStrategy } from "@angular/core"
 import { RatingComponent } from "../rating/rating.component"
 import { RecipeTimePipe } from "../recipe-time.pipe"
 import { NgClass } from "@angular/common"
@@ -8,6 +8,7 @@ import { MatButtonModule } from "@angular/material/button"
     selector: "more-info",
     imports: [RatingComponent, NgClass, RecipeTimePipe, MatButtonModule],
     templateUrl: "./more-info.component.html",
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ["./more-info.component.css"]
 })
 export class MoreInfoComponent {

@@ -1,4 +1,4 @@
-import { Component, Input, OnInit } from "@angular/core"
+import { Component, Input, OnInit, ChangeDetectionStrategy } from "@angular/core"
 import { Cocktail, EMPTY_COCKTAIL } from "../models/cocktail"
 import { BubbleComponent } from "../bubble/bubble.component"
 import { RouterLink } from "@angular/router"
@@ -9,6 +9,7 @@ import { environment } from "../../environments/environment"
     selector: "cocktail-card",
     imports: [BubbleComponent, RouterLink, NgOptimizedImage],
     templateUrl: "./cocktail-card.component.html",
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ["./cocktail-card.component.css"]
 })
 export class CocktailCardComponent implements OnInit {

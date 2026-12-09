@@ -1,4 +1,4 @@
-import { Component, OnDestroy, OnInit, Signal } from "@angular/core"
+import { Component, OnDestroy, OnInit, Signal, ChangeDetectionStrategy } from "@angular/core"
 import { Cocktail } from "../models/cocktail"
 import { BarRamonService } from "../bar-ramon.service"
 import { Meta } from "@angular/platform-browser"
@@ -25,6 +25,7 @@ type BarRamonParams = {
         MatIconModule,
     ],
     templateUrl: "./home-page.component.html",
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ["./home-page.component.css"]
 })
 export class HomePageComponent implements OnInit, OnDestroy {

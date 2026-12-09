@@ -1,4 +1,4 @@
-import { Component, Inject, OnDestroy, OnInit, DOCUMENT } from "@angular/core"
+import { Component, Inject, OnDestroy, OnInit, DOCUMENT, ChangeDetectionStrategy } from "@angular/core"
 import {
     DomSanitizer,
     Meta,
@@ -20,6 +20,7 @@ import { environment } from "../../environments/environment"
     selector: "cocktail-page",
     imports: [BubbleComponent, MoreInfoComponent],
     templateUrl: "./cocktail-page.component.html",
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ["./cocktail-page.component.css"]
 })
 export class CocktailPageComponent implements OnInit, OnDestroy {

@@ -1,4 +1,4 @@
-import { Component } from "@angular/core"
+import { Component, ChangeDetectionStrategy } from "@angular/core"
 import {
     FormArray,
     FormControl,
@@ -29,6 +29,7 @@ import { BarRamonService } from "../bar-ramon.service"
         MatIconModule,
     ],
     templateUrl: "./create-cocktail.component.html",
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrl: "./create-cocktail.component.css"
 })
 export class CreateCocktailComponent {

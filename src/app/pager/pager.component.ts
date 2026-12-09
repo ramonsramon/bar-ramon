@@ -7,7 +7,8 @@ import {
   Output,
   Signal,
   computed,
-  DOCUMENT
+  DOCUMENT,
+  ChangeDetectionStrategy
 } from "@angular/core"
 import { MatIconModule } from "@angular/material/icon"
 import { NgClass } from "@angular/common"
@@ -20,6 +21,7 @@ import { Subscription } from "rxjs"
     selector: "pager",
     imports: [MatIconModule, NgClass, MatButtonModule],
     templateUrl: "./pager.component.html",
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ["./pager.component.css"]
 })
 export class PagerComponent implements OnInit, OnDestroy {

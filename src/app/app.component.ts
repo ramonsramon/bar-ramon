@@ -1,4 +1,4 @@
-import { Component, afterNextRender } from "@angular/core"
+import { Component, afterNextRender, ChangeDetectionStrategy } from "@angular/core"
 import { NavLink } from "./models/nav-link"
 import { Analytics } from "@angular/fire/analytics"
 import { NavigationEnd, Router, RouterOutlet } from "@angular/router"
@@ -10,6 +10,7 @@ import { FooterComponent } from "./footer/footer.component"
     selector: "app-root",
     imports: [NavbarComponent, RouterOutlet, FooterComponent],
     templateUrl: "./app.component.html",
+    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ["./app.component.css"]
 })
 export class AppComponent {
